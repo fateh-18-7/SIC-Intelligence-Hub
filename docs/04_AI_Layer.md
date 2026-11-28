@@ -95,4 +95,4 @@ Report it honestly. For example: "AE02 passed 2 of 3; one run invented a regiona
 
 ## 5. Approved tools only
 
-This prototype uses synthetic data. Real compensation data is personal and commercially sensitive. It must only go into AI tools your employer has approved for that data class, under its data-protection and information-security policies. In practice: aggregate first, keep names out, keep a human approver, and keep the claim check. I don't know which AI tools GE HealthCare has approved; ask in the interview.
+This prototype uses synthetic data. Real compensation data is personal and commercially sensitive. It must only go into AI tools your employer has approved for that data class, under its data-protection and information-security policies. In practice: aggregate first, keep names out, keep a human approver, and keep the claim check.

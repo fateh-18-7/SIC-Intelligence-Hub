@@ -111,9 +111,9 @@ I simulated this on the verified workbook copy (**VERIFIED** for the Excel side;
 | Move `demo_hold_back\Sales_2026-11.csv` into `data\`, then Data > Refresh All | Schema_Check shows 4 files, all SchemaOK = TRUE. Raw rows go from 59 to 73. Waterfall variance stays 0 |
 | Status column | All 14 November rows are **Held - Missing FX rate**, because tFX has no 2026-11 rate, not even for EUR. C8 rises to 18, and the status is HOLD |
 | Add a tFX row: EUR, 2026-11, 1 | The 14 rows become Valid. **C5 RosterGap = 14** and **C2a cross-cut = 515,000**, because there are no November payout rows or quotas yet. The status stays HOLD |
-| Message for the interview | "The new month loads in seconds, nothing is lost (waterfall = 0), and the controls stop me paying until reference data, roster and quotas are in place." |
+| Takeaway | "The new month loads in seconds, nothing is lost (waterfall = 0), and the controls stop me paying until reference data, roster and quotas are in place." |
 
-Fallback if the refresh fails live: open `demo_hold_back` and show the screenshots you took during rehearsal. Then walk through the waterfall using the static table.
+Fallback if the refresh fails: walk through the waterfall using the static table.
 
 ## 7. Optional stretch: Power Automate (LICENCE-DEPENDENT, verify availability)
 

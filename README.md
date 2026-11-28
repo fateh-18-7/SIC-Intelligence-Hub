@@ -38,9 +38,8 @@ Principle: **AI explains, Excel calculates, a human approves.**
 | reference/ | Master tables as CSV |
 | demo_hold_back/Sales_2026-11.csv | Next-month file for the refresh demo |
 | docs/Formula_Reference.md | Every formula, generated from the workbook |
-| docs/01–05 | Controls & tests, Power Query, Power BI, AI layer, interview kit |
+| docs/01–04 | Controls & tests, Power Query, Power BI, AI layer |
 | docs/SOP.md | Monthly cycle |
-| JD_Mapping.pptx | One slide: job description → features |
 | tools/ | Python used only to generate data and check results (not part of what you maintain) |
 
 ## How to run
@@ -63,8 +62,6 @@ Principle: **AI explains, Excel calculates, a human approves.**
 | RLS, multi-page Power BI model, Power Automate | Documented in docs/03 and docs/02, not built |
 | Timing and AI pass rates | Not measured yet. Record real results only |
 
-Start with **SIC_Intelligence_Hub_Guide.pdf** if you are new to the project.
-
 ## Assumptions
 
 - Product families: AIS, PDx, PCS.
@@ -76,4 +73,11 @@ Start with **SIC_Intelligence_Hub_Guide.pdf** if you are new to the project.
 
 ## Limitations
 
-See docs/05_Interview_Kit.md, section 2.
+- **Plan complexity.** Real plans have product weightings, caps, accelerators, multiple measures, draws and SPIFFs. tPlan would need more columns and a measure dimension.
+- **Proration.** E108 left mid-September but is measured against a full monthly quota. Next step: prorate quota by active days.
+- **Territory split.** A mid-month change is credited by transaction date (correct), but the payout row's region is the region at period end. Splitting it would need proration.
+- **Clawbacks.** Credit notes net in the booking month. A real policy might link back to the original sale, recover across periods, and set a floor on negative payouts.
+- **Multi-currency policy.** Monthly average rates by transaction month. A real policy might use plan-rate FX or budget rates to stop currency moves affecting pay.
+- **Timing of crediting.** Orders vs shipment vs revenue recognition is a configurable choice. This prototype credits by booking date.
+- **Scale.** Excel is fine for thousands of rows. Next, move validation and aggregation to SQL or Python with the same rules and tests, and keep Excel and Power BI for review.
+- **Automation.** Logging is manual (no macros). Power Automate notifications and approvals are LICENCE-DEPENDENT.
